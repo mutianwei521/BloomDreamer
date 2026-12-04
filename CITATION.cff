@@ -1,5 +1,6 @@
 # Citation File Format for BloomDreamer (https://citation-file-format.github.io/).
-# A repository-wide license is not yet chosen, so the optional license field is left out.
+# The license is the MIT License (LICENSE in the repository); the metadata of the
+# three ROS 2 packages is not repeated here.
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "BloomDreamer: Autonomous Cyanobacterial Bloom Encirclement by World-Model Reinforcement Learning on an Unmanned Surface Vehicle"
@@ -38,6 +39,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-04"
 repository-code: "https://github.com/mutianwei521/BloomDreamer"
+license: "MIT"
 abstract: "Code of the Research Article submitted to Environmental Science & Technology. BloomDreamer is a world-model reinforcement learning framework with which an unmanned surface vehicle learns to find, approach and encircle cyanobacterial bloom patches from onboard sensing alone. It was developed in a Gazebo Harmonic simulation of Lake Madine with the WAM-V 16 of the Virtual RobotX framework. The repository contains the simulation environment, the Dual-RSSM world model and policy training, the deployment wrapper, the evaluation drivers and the trajectory-level containment analysis with which the results of the paper were produced."
 keywords:
   - "world model"

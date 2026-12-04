@@ -47,8 +47,8 @@ assets/figS5_world_model.png	174868	1a3ba4c4921f88cf1282af323ce7c22ee23a22c23171
 assets/figS6_continuation.png	79077	2d547687a45eea3f4ffdc0e3a0543c039e4befafbc666c2ddab8b14a55e672e2	figure of the manuscript (downscaled)	Figure S6 of the manuscript (continuation versus from-scratch training), width 1600 px
 assets/figS7_patrol.png	574794	7e940f73240fdbd910930e330af470815a0a4c8408891a0722359227f2ae3691	figure of the manuscript (downscaled)	Figure S7 of the manuscript (multi-patch patrol), width 1500 px
 assets/pipeline.png	526473	4eacebcccc4ec4acdffb2cb9d7a47d3fa91fe030e9792150f64090b8bacdde42	figure of the manuscript (downscaled)	Figure S3 of the manuscript (training pipeline), width 1800 px
-CITATION.cff	2955	308382c07a1cd37e90458ce23f1929fb909e96c3f1505b518da062f227fda549	written for the GitHub edition	Metadata for citing the software (Citation File Format)
-DOCUMENTATION.md	24912	ee61a1b366bf48b9fed21377398ada8afd6b54c6dfab3874566ca07af4272696	written for this release	Documentation of the code release (the README of the archived release, with a note on top): contents, requirements, installation, use, and the map from the paper to the code
+CITATION.cff	3007	d9ec62dd944f8bd908d37480ed5bb168e1b8384821616301be08c29348824fc0	written for the GitHub edition	Metadata for citing the software (Citation File Format)
+DOCUMENTATION.md	25021	64a1febddc59aa6cb75fd023c97b90f0e42cde42f6ae19ede548a4ea288ca554	written for this release	Documentation of the code release (the README of the archived release, with a note on top): contents, requirements, installation, use, and the map from the paper to the code
 evaluation/eval_ensemble.py	6449	54a55deac15d0f0f647e81de0d4db6b429b9c3720ee2cdc5ed769e6e72f933ea	verbatim copy	Action averaging over several actors without the wrapper (intermediate experiment)
 evaluation/eval_hier.py	15003	0ed896363c8f0a911c5dc66af33c90bf4c685ffb5926fa878b8e2a9c51dc68ee	verbatim copy	Deployment wrapper around one actor, last revision: circling by the actor, re-anchoring on drift and on offset orbits, orbit guard, optional patch progression
 evaluation/eval_hier_ens.py	12962	059914ae154a7e91ec585f1c77c4c3e82ddec45a0e49a99c5355530e99c554d8	verbatim copy	Deployment wrapper, version 5 (24 October): several actors averaged, with patch progression
@@ -99,11 +99,12 @@ gazebo/vrx/vrx_changes.patch	688	5945df3d056ff6466eb8a82fdad75e2972c1a9780394662
 gazebo/vrx/VRX_REVISION.txt	440	e294276c4b1847679c3e61aea67d508e0fc68e03deceac3f3bca71d9b5f1d603	verbatim copy	VRX repository, branch, commit and modified or added files
 gazebo/worlds/madine.sdf	14787	b2f80da0b1d0151be6e661f79496b9bd06532c1d67dc250c912c90b9542c6974	verbatim copy	Gazebo world 'madine': lake terrain, waves, wind and plugins (real-time factor 1); identical to the file in the VRX tree
 gazebo/worlds/madine_train.sdf	14795	17c5af0eeac7e648159336b42a470f7c03076658a56c90f72f26b2c1c90f439d	verbatim copy	Gazebo world 'madine_train': madine.sdf with real-time factor 100; the world of every experiment
+LICENSE	1081	b12a56d63c2f4725ad1b32b3e29f495ff772b550837ce89ac9b91580677a0885	written for this release	MIT License, the license of this release
 madine/madine_meta.json	370	c6468aeb5ed900db9e0401a2779a69c239e65d20332c29b9d60374d50d6aa574	verbatim copy	Geometry written by the terrain build: grid, world size, water level, centre
 madine/madine_poly.json	21105	9f8b1dee4b55b648d8e305f4acf9eb325749f58c965a63cabe23f39a96c72628	verbatim copy	Shoreline of Lac de Madine as returned by Nominatim (OpenStreetMap relation 1181986, ODbL)
 madine/osm_rel_1181986.json	920	365d6e82b4d56272f9ce7771bceeb31099ab1219db34b467533df77a6d20efd8	verbatim copy	OpenStreetMap relation 1181986 as returned by the API (ODbL)
-README.md	25796	bd420c3cc74b66f02ee21276a2ecaf63067d6311c5dd317165d1231236e05a82	written for the GitHub edition	Overview of the repository with the figures and animations of the paper: framework, pipeline, results, installation, quick start, citation
-README_zh.md	23803	229087edfb116637e4dd4410ab3eab868dd7e7330024a99a9af5b60a219de8eb	written for the GitHub edition	Chinese version of README.md
+README.md	25959	5ff4d5a7aa33bfd2089cf23663303ace1a665a3a34073575068fc501a6b7404a	written for the GitHub edition	Overview of the repository with the figures and animations of the paper: framework, pipeline, results, installation, quick start, citation
+README_zh.md	23960	1bf86b1bc7f9b4d4b52983e2f9ecb1bf755305310c99c551f74b5de4ec66f9e9	written for the GitHub edition	Chinese version of README.md
 rendering/render_anim.py	4101	d53b29e674b7814e0b60ce9c51b18e8c23205bc23d8ce8e8f7c30c507ba20601	verbatim copy	turn log_episodes.npz into MP4 animations
 rendering/render_topdown.py	3925	228efd97855f5a3499052d79fba50c44332038e05c9ae274703f2a4968f6a181	verbatim copy	full-frame bird's-eye map: blue water, green bloom belt, boat (oriented triangle) with fading wake searching for the front
 requirements.txt	692	1b54b633eb0dd3aafc0f2e77a3204c4a20a670a1117ea19215f579530594e9e9	written for this release	Python packages and the versions used; in this repository the reference to the README names DOCUMENTATION.md

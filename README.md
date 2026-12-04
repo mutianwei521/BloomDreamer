@@ -8,7 +8,7 @@ Tianwei Mu<sup>1,2</sup>, Bolin Shen<sup>1</sup>, Wenhong Wang<sup>2</sup>, Jiha
 
 <sup>1</sup>Shenyang Jianzhu University&nbsp;&nbsp;&nbsp;<sup>2</sup>Guangzhou Institute of Industrial Intelligence&nbsp;&nbsp;&nbsp;<sup>3</sup>Shenyang University&nbsp;&nbsp;&nbsp;<sup>4</sup>Shenyang Institute of Automation, Chinese Academy of Sciences&nbsp;&nbsp;&nbsp;<sup>5</sup>Donghua University
 
-[![ROS 2](https://img.shields.io/badge/ROS_2-Jazzy-2C5AA0?logo=ros&logoColor=white)](https://docs.ros.org/en/jazzy/) [![Gazebo](https://img.shields.io/badge/Gazebo-Harmonic-1B2A3A)](https://gazebosim.org/) [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-2.10-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/) [![Platform](https://img.shields.io/badge/Platform-Ubuntu%2024.04%20%7C%20WSL2-4C8C2B)](https://ubuntu.com/desktop/wsl) [![Vehicle](https://img.shields.io/badge/Vehicle-WAM--V%2016%20(VRX)-1F6F8B)](https://github.com/osrf/vrx)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE) [![ROS 2](https://img.shields.io/badge/ROS_2-Jazzy-2C5AA0?logo=ros&logoColor=white)](https://docs.ros.org/en/jazzy/) [![Gazebo](https://img.shields.io/badge/Gazebo-Harmonic-1B2A3A)](https://gazebosim.org/) [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-2.10-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/) [![Platform](https://img.shields.io/badge/Platform-Ubuntu%2024.04%20%7C%20WSL2-4C8C2B)](https://ubuntu.com/desktop/wsl) [![Vehicle](https://img.shields.io/badge/Vehicle-WAM--V%2016%20(VRX)-1F6F8B)](https://github.com/osrf/vrx)
 
 [**English**](./README.md) &nbsp;|&nbsp; [**简体中文**](./README_zh.md) &nbsp;|&nbsp; [Documentation](./DOCUMENTATION.md) &nbsp;|&nbsp; [Training commands](./TRAINING_COMMANDS.md) &nbsp;|&nbsp; [Citation](#citation)
 
@@ -297,4 +297,6 @@ The simulation builds on [VRX (Virtual RobotX)](https://github.com/osrf/vrx) by 
 
 ## License
 
-A repository-wide license is being finalized. Until a `LICENSE` file is added: the metadata of the three ROS 2 packages (`bloom_interfaces`, `bloom_field`, `bloom_env`) declares Apache-2.0, and third-party components keep their own licenses (VRX: Apache-2.0; OpenStreetMap data: ODbL; Copernicus DEM: © European Union and ESA, 2021).
+The code written by the authors is released under the [MIT License](./LICENSE); copyright © 2026 the BloomDreamer authors.
+
+The metadata of the three ROS 2 packages (`bloom_interfaces`, `bloom_field`, `bloom_env`; `package.xml`, `setup.py`) declares Apache-2.0. Third-party components keep their own licenses: VRX (Apache-2.0), OpenStreetMap shoreline data (ODbL), Copernicus DEM (© European Union and ESA, 2021).

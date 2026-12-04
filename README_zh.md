@@ -10,7 +10,7 @@ Tianwei Mu<sup>1,2</sup>, Bolin Shen<sup>1</sup>, Wenhong Wang<sup>2</sup>, Jiha
 
 <sup>1</sup>沈阳建筑大学&nbsp;&nbsp;&nbsp;<sup>2</sup>广州工业智能研究院&nbsp;&nbsp;&nbsp;<sup>3</sup>沈阳大学&nbsp;&nbsp;&nbsp;<sup>4</sup>中国科学院沈阳自动化研究所&nbsp;&nbsp;&nbsp;<sup>5</sup>东华大学
 
-[![ROS 2](https://img.shields.io/badge/ROS_2-Jazzy-2C5AA0?logo=ros&logoColor=white)](https://docs.ros.org/en/jazzy/) [![Gazebo](https://img.shields.io/badge/Gazebo-Harmonic-1B2A3A)](https://gazebosim.org/) [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-2.10-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/) [![Platform](https://img.shields.io/badge/Platform-Ubuntu%2024.04%20%7C%20WSL2-4C8C2B)](https://ubuntu.com/desktop/wsl) [![Vehicle](https://img.shields.io/badge/Vehicle-WAM--V%2016%20(VRX)-1F6F8B)](https://github.com/osrf/vrx)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE) [![ROS 2](https://img.shields.io/badge/ROS_2-Jazzy-2C5AA0?logo=ros&logoColor=white)](https://docs.ros.org/en/jazzy/) [![Gazebo](https://img.shields.io/badge/Gazebo-Harmonic-1B2A3A)](https://gazebosim.org/) [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-2.10-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/) [![Platform](https://img.shields.io/badge/Platform-Ubuntu%2024.04%20%7C%20WSL2-4C8C2B)](https://ubuntu.com/desktop/wsl) [![Vehicle](https://img.shields.io/badge/Vehicle-WAM--V%2016%20(VRX)-1F6F8B)](https://github.com/osrf/vrx)
 
 [**English**](./README.md) &nbsp;|&nbsp; [**简体中文**](./README_zh.md) &nbsp;|&nbsp; [文档](./DOCUMENTATION.md) &nbsp;|&nbsp; [训练命令](./TRAINING_COMMANDS.md) &nbsp;|&nbsp; [引用](#引用)
 
@@ -299,4 +299,6 @@ BloomDreamer/
 
 ## 许可证
 
-仓库级的许可证正在确定。在加入 `LICENSE` 文件之前：三个 ROS 2 功能包（`bloom_interfaces`、`bloom_field`、`bloom_env`）的元数据声明为 Apache-2.0，第三方组件保留各自的许可证（VRX：Apache-2.0；OpenStreetMap 数据：ODbL；Copernicus DEM：© 欧盟与 ESA，2021）。
+作者编写的代码以 [MIT 许可证](./LICENSE)发布，版权所有 © 2026 BloomDreamer 作者。
+
+三个 ROS 2 功能包（`bloom_interfaces`、`bloom_field`、`bloom_env`；`package.xml`、`setup.py`）的元数据声明为 Apache-2.0。第三方组件保留各自的许可证：VRX（Apache-2.0）；OpenStreetMap 岸线数据（ODbL）；Copernicus DEM（© 欧盟与 ESA，2021）。

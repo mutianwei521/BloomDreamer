@@ -5,7 +5,7 @@
 
 Code for the Research Article **“Autonomous Cyanobacterial Bloom Encirclement by World-Model Reinforcement Learning on an Unmanned Surface Vehicle”** by Tianwei Mu, Bolin Shen, Wenhong Wang, Jihai Liu, Qing Luo, Min Xiao, Jun Li, Hui Yang, Mingzhe Yuan and Manhong Huang, submitted to *Environmental Science & Technology*.
 
-Version 1.0, 2026-12-04. The archive holds 288 files; `MANIFEST.tsv` lists every file with its SHA-256 hash and a one-line description.
+Version 1.0, 2026-12-04. The archive holds 289 files; `MANIFEST.tsv` lists every file with its SHA-256 hash and a one-line description.
 
 ## 1. What the release contains
 
@@ -239,4 +239,4 @@ Without a checkpoint, the evaluation drivers can still be run with a freshly tra
 
 ## 11. License
 
-[To be completed by the authors before the public release. The metadata of the three ROS 2 packages (`package.xml`, `setup.py`) declares Apache-2.0.]
+The code written by the authors is released under the MIT License; the license text is in `LICENSE`. The metadata of the three ROS 2 packages (`package.xml`, `setup.py`) declares Apache-2.0. Third-party software and data keep their own licenses (Section 10).
