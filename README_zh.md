@@ -14,8 +14,6 @@ Tianwei Mu<sup>1,2</sup>, Bolin Shen<sup>1</sup>, Wenhong Wang<sup>2</sup>, Jiha
 
 [**English**](./README.md) &nbsp;|&nbsp; [**简体中文**](./README_zh.md) &nbsp;|&nbsp; [文档](./DOCUMENTATION.md) &nbsp;|&nbsp; [训练命令](./TRAINING_COMMANDS.md) &nbsp;|&nbsp; [引用](#引用)
 
-*Research Article，投稿至 Environmental Science & Technology（审稿中）*
-
 </div>
 
 <img src="assets/demo_hero.gif" alt="动画：学习得到的策略在仿真湖泊的真实感场上贴着边界绕水华斑块环行" width="100%">

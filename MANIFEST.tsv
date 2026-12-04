@@ -103,8 +103,8 @@ LICENSE	1081	b12a56d63c2f4725ad1b32b3e29f495ff772b550837ce89ac9b91580677a0885	wr
 madine/madine_meta.json	370	c6468aeb5ed900db9e0401a2779a69c239e65d20332c29b9d60374d50d6aa574	verbatim copy	Geometry written by the terrain build: grid, world size, water level, centre
 madine/madine_poly.json	21105	9f8b1dee4b55b648d8e305f4acf9eb325749f58c965a63cabe23f39a96c72628	verbatim copy	Shoreline of Lac de Madine as returned by Nominatim (OpenStreetMap relation 1181986, ODbL)
 madine/osm_rel_1181986.json	920	365d6e82b4d56272f9ce7771bceeb31099ab1219db34b467533df77a6d20efd8	verbatim copy	OpenStreetMap relation 1181986 as returned by the API (ODbL)
-README.md	25959	5ff4d5a7aa33bfd2089cf23663303ace1a665a3a34073575068fc501a6b7404a	written for the GitHub edition	Overview of the repository with the figures and animations of the paper: framework, pipeline, results, installation, quick start, citation
-README_zh.md	23960	1bf86b1bc7f9b4d4b52983e2f9ecb1bf755305310c99c551f74b5de4ec66f9e9	written for the GitHub edition	Chinese version of README.md
+README.md	25891	0dc05769f064bc95f28403579c00db584a19c552f2455c86cd350491836f2fcb	written for the GitHub edition	Overview of the repository with the figures and animations of the paper: framework, pipeline, results, installation, quick start, citation
+README_zh.md	23878	bddffd52e7e5e87d61231ce471d42cb86d9d820828b7da4566d4f1a99885b3da	written for the GitHub edition	Chinese version of README.md
 rendering/render_anim.py	4101	d53b29e674b7814e0b60ce9c51b18e8c23205bc23d8ce8e8f7c30c507ba20601	verbatim copy	turn log_episodes.npz into MP4 animations
 rendering/render_topdown.py	3925	228efd97855f5a3499052d79fba50c44332038e05c9ae274703f2a4968f6a181	verbatim copy	full-frame bird's-eye map: blue water, green bloom belt, boat (oriented triangle) with fading wake searching for the front
 requirements.txt	692	1b54b633eb0dd3aafc0f2e77a3204c4a20a670a1117ea19215f579530594e9e9	written for this release	Python packages and the versions used; in this repository the reference to the README names DOCUMENTATION.md

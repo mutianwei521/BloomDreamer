@@ -12,8 +12,6 @@ Tianwei Mu<sup>1,2</sup>, Bolin Shen<sup>1</sup>, Wenhong Wang<sup>2</sup>, Jiha
 
 [**English**](./README.md) &nbsp;|&nbsp; [**简体中文**](./README_zh.md) &nbsp;|&nbsp; [Documentation](./DOCUMENTATION.md) &nbsp;|&nbsp; [Training commands](./TRAINING_COMMANDS.md) &nbsp;|&nbsp; [Citation](#citation)
 
-*Research Article submitted to Environmental Science & Technology*
-
 </div>
 
 <img src="assets/demo_hero.gif" alt="Animation: a learned policy circles a bloom patch on the realistic field of the simulated lake" width="100%">
