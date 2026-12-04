@@ -16,9 +16,9 @@ Tianwei Mu<sup>1,2</sup>, Bolin Shen<sup>1</sup>, Wenhong Wang<sup>2</sup>, Jiha
 
 </div>
 
-<img src="assets/demo_encircle.gif" alt="Animation: an unmanned surface vessel driven by a learned policy circles bloom patches on a simulated lake" width="100%">
+<img src="assets/demo_hero.gif" alt="Animation: a learned policy circles a bloom patch on the realistic field of the simulated lake" width="100%">
 
-<p align="center"><b>A learned policy encircles a cyanobacterial bloom patch.</b> Top-down view of one mission in the Lake Madine simulation: the USV (▲) starts next to a bloom patch (★ spawn point) and circles it (Video S3 of the Supporting Information). Red dashed line: bloom contour; white wake: the last 90 control steps.</p>
+<p align="center"><b>A learned policy encircles a cyanobacterial bloom patch.</b> Top-down view of one 2,400-step mission on the realistic field in the Lake Madine simulation: the USV (▲) starts at a bloom patch (★ spawn point) and circles it along its boundary until the end of the mission, with a positive cumulative return (Video S4 of the Supporting Information). Red dashed line: bloom contour; white wake: the last 90 control steps.</p>
 
 ## Overview
 

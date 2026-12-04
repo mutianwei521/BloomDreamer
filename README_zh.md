@@ -18,9 +18,9 @@ Tianwei Mu<sup>1,2</sup>, Bolin Shen<sup>1</sup>, Wenhong Wang<sup>2</sup>, Jiha
 
 </div>
 
-<img src="assets/demo_encircle.gif" alt="动画：学习得到的策略驱动无人水面艇在仿真湖面上围圈蓝藻水华斑块" width="100%">
+<img src="assets/demo_hero.gif" alt="动画：学习得到的策略在仿真湖泊的真实感场上贴着边界绕水华斑块环行" width="100%">
 
-<p align="center"><b>学习得到的策略自主围圈蓝藻水华斑块。</b>马迪讷湖（Lake Madine）仿真中一次任务的俯视图：无人艇（▲）从水华斑块旁（★ 出发点）出发并绕其环行（支撑材料视频 S3）。红色虚线为水华轮廓，白色尾迹为最近 90 个控制步的轨迹。</p>
+<p align="center"><b>学习得到的策略自主围圈蓝藻水华斑块。</b>马迪讷湖（Lake Madine）仿真中真实感场上一次 2,400 步任务的俯视图：无人艇（▲）从一个水华斑块（★ 出发点）出发，贴着斑块边界环行直至任务结束，累计回报为正（支撑材料视频 S4）。红色虚线为水华轮廓，白色尾迹为最近 90 个控制步的轨迹。</p>
 
 ## 概述
 
