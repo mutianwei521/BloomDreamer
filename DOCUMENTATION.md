@@ -3,7 +3,7 @@
 
 # BloomDreamer — source code
 
-Code for the Research Article **“Autonomous Cyanobacterial Bloom Encirclement by World-Model Reinforcement Learning on an Unmanned Surface Vehicle”** by Tianwei Mu, Bolin Shen, Wenhong Wang, Jihai Liu, Qing Luo, Min Xiao, Jun Li, Hui Yang, Mingzhe Yuan and Manhong Huang, submitted to *Environmental Science & Technology*.
+Code for the Research Article **“Autonomous Cyanobacterial Bloom Encirclement by World-Model Reinforcement Learning on an Unmanned Surface Vehicle”** by Tianwei Mu, Bolin Shen, Wenhong Wang, Jihai Liu, Qing Luo, Min Xiao, Jun Li, Hui Yang, Mingzhe Yuan and Manhong Huang.
 
 Version 1.0, 2026-12-04. The archive holds 289 files; `MANIFEST.tsv` lists every file with its SHA-256 hash and a one-line description.
 

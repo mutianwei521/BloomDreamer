@@ -40,7 +40,7 @@ version: "1.0.0"
 date-released: "2026-12-04"
 repository-code: "https://github.com/mutianwei521/BloomDreamer"
 license: "MIT"
-abstract: "Code of the Research Article submitted to Environmental Science & Technology. BloomDreamer is a world-model reinforcement learning framework with which an unmanned surface vehicle learns to find, approach and encircle cyanobacterial bloom patches from onboard sensing alone. It was developed in a Gazebo Harmonic simulation of Lake Madine with the WAM-V 16 of the Virtual RobotX framework. The repository contains the simulation environment, the Dual-RSSM world model and policy training, the deployment wrapper, the evaluation drivers and the trajectory-level containment analysis with which the results of the paper were produced."
+abstract: "BloomDreamer is a world-model reinforcement learning framework with which an unmanned surface vehicle learns to find, approach and encircle cyanobacterial bloom patches from onboard sensing alone. It was developed in a Gazebo Harmonic simulation of Lake Madine with the WAM-V 16 of the Virtual RobotX framework. The repository contains the simulation environment, the Dual-RSSM world model and policy training, the deployment wrapper, the evaluation drivers and the trajectory-level containment analysis with which the results of the paper were produced."
 keywords:
   - "world model"
   - "reinforcement learning"
