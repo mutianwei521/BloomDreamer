@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# ROS 2 / colcon build products
+build/
+install/
+log/
+
+# simulator session logs
+*.log
+
+# checkpoints, datasets and mission logs are not tracked
+*.pt
+*.pth
+*.npz
+
+# editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

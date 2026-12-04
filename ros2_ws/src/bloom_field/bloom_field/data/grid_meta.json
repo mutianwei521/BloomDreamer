@@ -1,0 +1,12 @@
+{
+  "N": 512,
+  "dx": 12.556431214805604,
+  "center_lonlat": [
+    5.734676391550701,
+    48.918962350967874
+  ],
+  "world_extent_m": 6428.892781980469,
+  "water_cells": 60601,
+  "water_area_km2": 9.554593934004812,
+  "note": "row 0 = north; world (x,y) ENU meters, origin at lake centroid; same grid as the gazebo madine terrain heightmap"
+}

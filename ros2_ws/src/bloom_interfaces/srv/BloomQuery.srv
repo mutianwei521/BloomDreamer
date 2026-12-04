@@ -1,0 +1,10 @@
+# Point query against the bloom concentration field (world ENU frame, meters).
+float64 x
+float64 y
+---
+# Bilinearly interpolated concentration (normalized 0..1 unless scaled)
+float64 concentration
+# Spatial gradient d(c)/dx, d(c)/dy
+float64[2] gradient
+# False if the point is on land / outside the grid
+bool in_water

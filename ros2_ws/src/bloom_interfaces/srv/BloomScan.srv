@@ -1,0 +1,13 @@
+# Forward-looking fan scan: distance to the "virtual shoreline" where the
+# concentration first crosses the threshold (bloom front), like a 2D lidar
+# whose targets are the front instead of obstacles.
+float64 x
+float64 y
+float64 theta        # heading, rad, world ENU frame
+float64 fov          # total field of view, rad, centered on theta
+uint16 n_beams
+float64 range_max    # m
+float64 threshold    # concentration threshold defining the front
+---
+float64[] ranges     # per-beam distance to first threshold crossing (clamped to range_max)
+float64[] intensities  # concentration found at the returned range

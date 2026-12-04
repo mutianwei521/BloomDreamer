@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<sdf version="1.11">
+  <model name="madine_terrain">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <pose>0 0 -8.5 0 0 0</pose>
+        <geometry>
+          <heightmap>
+            <uri>madine_heightmap.png</uri>
+            <size>6428.9 6428.9 128.5</size>
+          </heightmap>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <heightmap>
+            <uri>madine_heightmap.png</uri>
+            <size>6428.9 6428.9 128.5</size>
+            <pos>0 0 -8.5</pos>
+            <texture>
+              <size>50</size>
+              <diffuse>textures/grass.png</diffuse>
+              <normal>textures/grass.png</normal>
+            </texture>
+            <texture>
+              <size>50</size>
+              <diffuse>textures/dirt.png</diffuse>
+              <normal>textures/dirt.png</normal>
+            </texture>
+            <blend>
+              <min_height>42.0</min_height>
+              <fade_dist>30.0</fade_dist>
+            </blend>
+          </heightmap>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

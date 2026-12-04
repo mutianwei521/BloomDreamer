@@ -1,0 +1,14 @@
+# VRX repository state (read-only record)
+HEAD: 7609d1bd90ce7edb29d040a082f949e8b089c864
+describe: 7609d1b
+branch: jazzy
+remote: https://github.com/osrf/vrx.git
+## git status --short
+ M vrx_gz/src/vrx_gz/model.py
+?? vrx_gz/models/madine_terrain/
+?? vrx_gz/models/madine_waves/
+?? vrx_gz/worlds/madine.sdf
+?? vrx_gz/worlds/madine_train.sdf
+## git diff --stat
+ vrx_gz/src/vrx_gz/model.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
